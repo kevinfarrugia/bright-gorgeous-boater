@@ -6,7 +6,6 @@
     <title>iframe loading="lazy"</title>
     <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon" />
     <link rel="stylesheet" href="/style.css" />
-    <script src="/script.js" defer></script>
   </head>
   <body>
     <div class="content">
@@ -505,12 +504,5 @@
         </div>
       </main>
     </div>
-    <script>
-      document.getElementById("btn").addEventListener("click", () => {
-        document.querySelectorAll(".lazy").forEach((n) => {
-          n.setAttribute("src", n.getAttribute("data-src"));
-        });
-      });
-    </script>
   </body>
 </html>
